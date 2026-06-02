@@ -10,7 +10,11 @@ const app = express();
 
 app.use(express.json());
 
-app.use(cors());
+app.use(
+  cors({
+    origin: [process.env.LOCAL_URL, process.env.PROD_URL]
+  })
+);
 
 app.use("/api/contact", contactRoutes);
 
