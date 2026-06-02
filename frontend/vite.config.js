@@ -9,15 +9,7 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
-  server: {
-    port: process.env.PORT,
-    proxy: {
-      '/api': {
-        target: process.env.VITE_API_URL,
-        changeOrigin: true,
-      },
-    },
-  },
+ 
   build: {
     rollupOptions: {
       output: {
